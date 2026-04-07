@@ -1,0 +1,1 @@
+SELECT * FROM marts.fact_order_master;

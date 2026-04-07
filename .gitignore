@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+data/raw/*.csv
+data/archive/*
+*.hyper
+*.sqlite
