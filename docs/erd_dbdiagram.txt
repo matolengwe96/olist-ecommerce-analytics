@@ -1,0 +1,66 @@
+// Olist E-commerce Analytics - Logical ERD (dbdiagram.io style)
+
+Table fact_order_master {
+  order_id varchar [pk]
+  customer_id varchar
+  order_purchase_timestamp timestamp
+  order_status varchar
+  payment_value numeric
+}
+
+Table customers {
+  customer_id varchar [pk]
+  customer_unique_id varchar
+  customer_city varchar
+  customer_state varchar
+}
+
+Table order_items {
+  order_id varchar
+  order_item_id int
+  product_id varchar
+  seller_id varchar
+  price numeric
+  freight_value numeric
+
+  indexes {
+    (order_id, order_item_id) [pk]
+  }
+}
+
+Table order_payments {
+  order_id varchar
+  payment_sequential int
+  payment_type varchar
+  payment_installments int
+  payment_value numeric
+
+  indexes {
+    (order_id, payment_sequential) [pk]
+  }
+}
+
+Table order_reviews {
+  review_id varchar [pk]
+  order_id varchar
+  review_score int
+  review_creation_date timestamp
+}
+
+Table products {
+  product_id varchar [pk]
+  product_category_name varchar
+}
+
+Table sellers {
+  seller_id varchar [pk]
+  seller_city varchar
+  seller_state varchar
+}
+
+Ref: fact_order_master.order_id > order_items.order_id
+Ref: fact_order_master.order_id > order_payments.order_id
+Ref: fact_order_master.order_id > order_reviews.order_id
+Ref: fact_order_master.customer_id > customers.customer_id
+Ref: order_items.product_id > products.product_id
+Ref: order_items.seller_id > sellers.seller_id

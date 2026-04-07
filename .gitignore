@@ -1,11 +1,25 @@
+# Python cache and temp
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
 *.log
 *.tmp
+
+# OS junk
 .DS_Store
 Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
 
+# Raw and archive data files
 data/raw/*.csv
-data/archive/*
+data/archive/*.zip
+*.zip
+
+# Tableau temporary and cache files
 *.hyper
+*.tde
 *.sqlite
+*.twbr
+~*.twb

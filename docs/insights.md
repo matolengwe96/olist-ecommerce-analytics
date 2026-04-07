@@ -1,13 +1,12 @@
 # Key Insights
 
-## Revenue Concentration
-São Paulo contributes the highest share of revenue, followed by Rio de Janeiro and Minas Gerais.
+## Confirmed Business Insight
+Revenue is concentrated in Sao Paulo, Rio de Janeiro, and Minas Gerais.
 
-## Time Trend
-Revenue fluctuates over time, with visible peaks and slower periods across the year.
+## Confirmed KPI Snapshot
+- Total Revenue: `R16.01M`
+- Total Orders: `99,441`
+- Average Order Value: implemented in Tableau
 
-## Geographic Performance
-The southeast region is the strongest sales area in the dataset.
-
-## Dashboard Design Choice
-Additional visuals were intentionally excluded to preserve dashboard clarity and usability.
+## Context
+These insights are based on the final analytics model anchored on `marts.fact_order_master`.
