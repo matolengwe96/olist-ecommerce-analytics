@@ -99,6 +99,15 @@ Build a reliable analytics workflow that transforms raw transactional data into 
 `-- Tableau/
 ```
 
+## Environment Setup
+
+1. Create and activate a Python virtual environment.
+2. Install dependencies:
+   - `pip install -r requirements.txt`
+3. Start Jupyter:
+   - `jupyter notebook`
+4. Open notebooks in `notebooks/` and select your Python kernel.
+
 ## How to Reproduce
 
 1. Create PostgreSQL database: `olist_analytics`.
